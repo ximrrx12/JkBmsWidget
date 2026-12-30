@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">JK BMS Moto Widget</string>
+    <string name="widget_description">Muestra batería %, temperatura y autonomía estimada en km desde tu JK BMS</string>
+</resources>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configuración JK BMS Moto"
+            android:textColor="#F0F6FC"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Configura tu batería y tu peso para calcular la autonomía en el widget."
+            android:textColor="#8B949E"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Dirección MAC del JK BMS (ej. C8:47:80:XX:XX:XX)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_mac"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="C8:47:80:00:00:00"
+            android:inputType="textCapCharacters"
+            android:textColor="#F0F6FC"
+            android:textColorHint="#484F58" />
+
+        <Button
+            android:id="@+id/btn_scan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#8957E5"
+            android:text="Buscar JK BMS automáticamente"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Voltaje nominal de la batería (V)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_voltage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="#F0F6FC" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Capacidad nominal de la batería (Ah)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_capacity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="#F0F6FC" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Tu peso (kg)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_weight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="#F0F6FC" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Consumo base estimado (Wh/km para 75 kg)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_wh_km"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="#F0F6FC" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Reserva de seguridad (%)"
+            android:textColor="#C9D1D9"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/et_reserve"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal"
+            android:textColor="#F0F6FC" />
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#238636"
+            android:text="Guardar y actualizar widget"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btn_test_read"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#1F6FEB"
+            android:text="Leer JK BMS ahora"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Estado: listo"
+            android:textColor="#8B949E"
+            android:textSize="14sp" />
+    </LinearLayout>
+</ScrollView>
