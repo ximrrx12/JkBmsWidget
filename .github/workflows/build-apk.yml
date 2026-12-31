@@ -19,13 +19,16 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Configurar Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Configurar Gradle 8.8
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.8"
+
+      - name: Verificar Android SDK y aceptar licencias
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls -la "$ANDROID_HOME/platforms" || true
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
 
       - name: Compilar APK Debug
         run: gradle assembleDebug --no-daemon
